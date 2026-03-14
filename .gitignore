@@ -1,0 +1,10 @@
+# Databricks & secrets
+.env
+.databrickscfg
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
